@@ -23,7 +23,7 @@ Follow these steps to run the script every Sunday at 5 AM:
    - Program/script: `powershell.exe`  
    - Add arguments:  
      ```
-     -ExecutionPolicy Bypass -File "C:\Scripts\UpdateCloudflared.ps1"
+     -ExecutionPolicy Bypass -File "C:\Scripts\cloudflared-update.ps1"
      ```  
    - Click **OK**
 
